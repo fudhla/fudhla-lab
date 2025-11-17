@@ -10,7 +10,7 @@ class PegawaiController extends Controller
      */
     public function index()
     {
-        $data['name']             = "Nabila Surya";
+        $data['name']             = "Fudhla";
         $data['hobbies']          = ["Membaca", "Menulis", "Mendengarkan Musik", "Traveling", "Fotografi"];
         $data['future_goal']      = "Menjadi Data Scientist";
         $data['tgl_lahir']        = "2005-10-16";

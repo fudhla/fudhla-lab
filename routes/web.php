@@ -36,7 +36,7 @@ Route::get('/about', function () {
     return view('halaman-about');
 });
 Route::get('/pengguna', function () {
-    return "Nama ak nabila";
+    return "Nama ak fudhla";
 });
 Route::get('/home', [HomeController::class, 'index']);
 Route::get('/diriku', [PegawaiController::class, 'index']);
