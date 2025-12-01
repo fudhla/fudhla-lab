@@ -60,7 +60,9 @@ class UserController extends Controller
         $request->validate([
             'name' => 'required|string|max:255',
             'email' => 'required|string|email|max:255|unique:users',
-            'password' => 'required|string|min:8|confirmed', // Gunakan 'confirmed' jika ada input password_confirmation
+            
+            'password' => 'required|string|min:8|confirmed',
+            // Gunakan 'confirmed' jika ada input password_confirmation
             // Tambahkan validasi untuk 'role' dan 'telepon' jika ada di form:
             // 'role' => 'nullable|in:admin,staff,user',
             // 'telepon' => 'nullable|string|max:20',

@@ -92,10 +92,13 @@
                     <th class="border-gray-200">Nomor HP</th>
                     <th class="border-gray-200">Tanggal Lahir</th>
                     <th class="border-gray-200">Gender</th>
+                    <th class="border-gray-200">Role</th>
                     <th class="border-gray-200">Aksi</th>
+
                 </tr>
             </thead>
             <tbody>
+
                 @forelse ($dataPelanggan as $index => $pelanggan)
                     <tr>
                         <td>{{ $dataPelanggan->firstItem() + $index }}</td>
@@ -105,6 +108,7 @@
                         <td>{{ $pelanggan->birthday ? \Carbon\Carbon::parse($pelanggan->birthday)->format('d-m-Y') : '-' }}
                         </td>
                         <td>{{ $pelanggan->gender ?? '-' }}</td>
+                        <td>{{ $pelanggan->role ?? '-' }}</td>
                         <td>
                             <div class="btn-group">
                                 <a href="{{ route('pelanggan.edit', $pelanggan->pelanggan_id) }}"
